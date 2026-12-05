@@ -41,3 +41,10 @@ build/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Hardhat generated files
+blockchain/artifacts/
+blockchain/cache/
+
+# Python generated files
+backend/__pycache__/
