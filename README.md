@@ -463,9 +463,9 @@ Check that `frontend/package.json` contains the Vite `dev` script.
 
 ## Contributors
 
-Ashwin Sangokar
-Srushti Pounikar
-Anish Rajigare
-Anjali Shendge 
+- Ashwin Sangokar
+- Srushti Pounikar
+- Anish Rajigare
+- Anjali Shendge 
 
 
